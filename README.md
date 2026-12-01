@@ -10,7 +10,7 @@
 
 프레임워크 없이 순수 **Java(Swing, Socket, JDBC)**만으로 클라이언트-서버 아키텍처를 직접 구현한 의류 쇼핑몰 데스크톱 프로그램입니다.
 
-- **개발 형태:** 팀/학습 프로젝트 (Client-Server 데스크톱 애플리케이션)
+- **개발 형태:** 5인 팀/학습 프로젝트 (Client-Server 데스크톱 애플리케이션)
 - **통신 구조:** TCP Socket 기반 커스텀 프로토콜 (`데이터:프로토콜코드`) 및 직렬화(`ObjectInputStream` / `ObjectOutputStream`) 통신
 
 ---
